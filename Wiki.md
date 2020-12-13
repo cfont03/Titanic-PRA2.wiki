@@ -2,11 +2,10 @@ Aquest repositori ha estat desenvolupat pels estudiants Jordi Dil Giró i Carlot
 
 El repositori consisteix dels següents fitxers:
 * Readme.md: Conté informació sobre l'objectiu i la realització del projecte.
-* Abacus_Scraping.py: Conté el codi en llenguatge Python per tal de dur a terme el Web Scraping.
 * Respostes.pdf: Es responen les preguntes plantejades per l'activitat de la pràctica.
 
 I de les següents carpetes:
 * Original: conté els datasets originals
 * Result: conté els datasets resultants per la anàlisis
-* Code: conté la descàrrega d'imatges després de realitzar Web Scraping.
+* Code: conté el codi en llenguatge R per dur a terme la anàlisis
 
